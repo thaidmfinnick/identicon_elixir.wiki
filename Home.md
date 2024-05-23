@@ -1,1 +1,1 @@
-Welcome to the identicon_elixir wiki!
+Welcome to the identicon_elixir wiki !
